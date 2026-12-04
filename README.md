@@ -1,6 +1,26 @@
+<div align="center">
+
 # ExamArchitect
 
-**Automated University Examination Timetable Generation and Resource Optimization Using Graph Coloring and Constraint-Based Backtracking**
+### Automated University Examination Timetable Generation and Resource Optimization Using Graph Coloring and Constraint-Based Backtracking
+
+**Design and Analysis of Algorithms — Academic Project**
+
+**Group: 5C456**
+
+### Submitted by
+
+| Student name | Enrollment number |
+| :--- | :---: |
+| Yojak Mittal | 06614802724 |
+| Tegjot Singh | 08314802724 |
+| Ankul | 12014802724 |
+
+</div>
+
+---
+
+## Project overview
 
 A university examination office can import registrations, inspect elective and backlog conflicts, schedule exams, split candidates across rooms, assign individual seats and faculty, and publish an approved timetable. A disruption creates a new version. Students and faculty see their own published assignments. All demonstration records are synthetic.
 
@@ -66,6 +86,6 @@ The 350-case suite includes randomized graph invariants, an exhaustive calendar 
 | API contract | [Interactive reference when running](http://127.0.0.1:8000/docs) and [API guide](docs/API.md) |
 | Measurements and charts | [Experiment report](docs/experiments.md), [CSV](experiments/results.csv) |
 | Testing evidence | [Testing report](docs/testing.md) |
-| Demonstration, user manual and viva | [User manual](docs/user_manual.md) and [viva questions](docs/viva.md) |
+| Demonstration and user manual | [User manual](docs/user_manual.md) |
 | Presentation | [Slide source](web/presentation.html). Open the HTML directly or visit /presentation.html on the running server. Use arrow keys to present. |
 | Sample data | [Seeded example](datasets/micro.json) |
