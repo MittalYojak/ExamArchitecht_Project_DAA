@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS users(login TEXT PRIMARY KEY,role TEXT NOT NULL CHECK(role IN ('admin','faculty','student')),identity TEXT NOT NULL,salt TEXT NOT NULL,digest TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS tokens(hash TEXT PRIMARY KEY,login TEXT NOT NULL REFERENCES users(login),expires DOUBLE PRECISION NOT NULL);
+CREATE TABLE IF NOT EXISTS drafts(id TEXT PRIMARY KEY,scenario TEXT NOT NULL,changed DOUBLE PRECISION NOT NULL);
+CREATE TABLE IF NOT EXISTS runs(id TEXT PRIMARY KEY,session_id TEXT NOT NULL,parent TEXT REFERENCES runs(id),created DOUBLE PRECISION NOT NULL,stage TEXT NOT NULL,scenario TEXT NOT NULL,config TEXT NOT NULL,result TEXT,nodes INTEGER DEFAULT 0,cancelled INTEGER DEFAULT 0);
+CREATE UNIQUE INDEX IF NOT EXISTS published_once ON runs(session_id) WHERE stage='Published';
+CREATE TABLE IF NOT EXISTS assignments(run TEXT REFERENCES runs(id),exam TEXT,slot TEXT NOT NULL,PRIMARY KEY(run,exam));
+CREATE TABLE IF NOT EXISTS seats(run TEXT,exam TEXT,student TEXT,slot TEXT,room TEXT,seat INTEGER,PRIMARY KEY(run,exam,student),UNIQUE(run,slot,room,seat),FOREIGN KEY(run,exam) REFERENCES assignments(run,exam));
+CREATE INDEX IF NOT EXISTS seats_personal ON seats(run,student);
+CREATE TABLE IF NOT EXISTS duties(run TEXT REFERENCES runs(id),slot TEXT,room TEXT,faculty TEXT,PRIMARY KEY(run,slot,faculty));
+CREATE INDEX IF NOT EXISTS duties_personal ON duties(run,faculty);
+CREATE TABLE IF NOT EXISTS availability(session_id TEXT,faculty TEXT,slots TEXT,PRIMARY KEY(session_id,faculty));
+CREATE TABLE IF NOT EXISTS audit_log(id TEXT PRIMARY KEY,created DOUBLE PRECISION NOT NULL,actor TEXT NOT NULL,event TEXT NOT NULL,target TEXT NOT NULL,detail TEXT NOT NULL);
