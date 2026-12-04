@@ -26,18 +26,80 @@ A university examination office can import registrations, inspect elective and b
 
 ![Measured experiments](experiments/measurements.png)
 
-## Run on Windows
+## Quick start — run locally
 
-Use Python 3.12. From the extracted or cloned repository, run in PowerShell:
+### 1. Prerequisites
+
+Install [Python 3.12](https://www.python.org/downloads/) and, if cloning, [Git](https://git-scm.com/downloads). SQLite is built into Python; no separate database server, Node.js or Docker is needed for the local demo.
+
+### 2. Download the project
+
+```sh
+git clone https://github.com/MittalYojak/ExamArchitecht_Project_DAA.git
+cd ExamArchitecht_Project_DAA
+```
+
+Alternatively, select **Code → Download ZIP** on GitHub, extract the archive and open a terminal inside the extracted folder (the one containing `manage.py`).
+
+### 3. Install and launch
+
+Choose the commands for your terminal. Run each line in order.
+
+**Windows — PowerShell**
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python -m pip install -r requirements.txt
-.\.venv\Scripts\python manage.py demo
-.\.venv\Scripts\python -m uvicorn backend.main:app --port 8000
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe manage.py demo
+.\.venv\Scripts\python.exe -m uvicorn backend.main:app --port 8000
 ```
 
-Open **http://127.0.0.1:8000**. The provisioning command prints each new account's random password once. Save the three credentials for the demo. The administrator account is named `admin`, the student is `student` (S00001), and the invigilator is `faculty` (F001). Existing accounts retain their passwords. Keep the server terminal open. On macOS/Linux use `python3 -m venv .venv` and `.venv/bin/python` in the remaining commands.
+**Windows — Git Bash / UCRT64**
+
+```bash
+py -3.12 -m venv .venv
+./.venv/Scripts/python.exe -m pip install -r requirements.txt
+./.venv/Scripts/python.exe manage.py demo
+./.venv/Scripts/python.exe -m uvicorn backend.main:app --port 8000
+```
+
+**macOS / Linux (Python 3.12 installed)**
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python manage.py demo
+.venv/bin/python -m uvicorn backend.main:app --port 8000
+```
+
+### 4. Open the application and sign in
+
+Keep the terminal running and visit **[http://127.0.0.1:8000](http://127.0.0.1:8000)** in your browser.
+
+| Username | Role |
+|---|---|
+| `admin` | Examination administrator — recommended for the full demo |
+| `student` | Student (S00001) |
+| `faculty` | Invigilator (F001) |
+
+**Passwords:** The `manage.py demo` command prints randomly generated passwords for newly created accounts. Save them when they appear. Existing accounts retain their passwords; rerunning the command does not reset them.
+
+Other local pages: [API documentation](http://127.0.0.1:8000/docs) and [project presentation](http://127.0.0.1:8000/presentation.html).
+
+### 5. Stop or restart
+
+Press **Ctrl+C** to stop the server. To restart later, open a terminal in the same project folder and rerun only the final Uvicorn command for your terminal from step 3. Your database and credentials persist; there is no need to reinstall dependencies or initialize the demo again.
+
+### Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| `command not found` in Git Bash | Use the Git Bash commands with forward slashes, not PowerShell backslashes. |
+| `py -3.12` not found | Install Python 3.12 with the Windows Python launcher. |
+| Cannot find `manage.py` or `requirements.txt` | Open the terminal in the project root. |
+| Browser cannot connect | Ensure the server is still running and use the local address above. |
+| Port 8000 already in use | Change `--port 8000` to `--port 8001` and open http://127.0.0.1:8001 instead. |
+| Login password unknown | Check the original demo provisioning output; passwords are not hardcoded. |
 
 ## First demonstration
 
