@@ -1,0 +1,1523 @@
+{
+  "name": "Micro · sparse · 42",
+  "university": "Demonstration University",
+  "year": 2026,
+  "students": [
+    {
+      "id": "S00001",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": true
+    },
+    {
+      "id": "S00002",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00003",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00004",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00005",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00006",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00007",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00008",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00009",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00010",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00011",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00012",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00013",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00014",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00015",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00016",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00017",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00018",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00019",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00020",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00021",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00022",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00023",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00024",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00025",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00026",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00027",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00028",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00029",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00030",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00031",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00032",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": true
+    },
+    {
+      "id": "S00033",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00034",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00035",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00036",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00037",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00038",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00039",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00040",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00041",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00042",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00043",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00044",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00045",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00046",
+      "programme": "IT",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00047",
+      "programme": "CSE",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00048",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    },
+    {
+      "id": "S00049",
+      "programme": "CSE",
+      "semester": 3,
+      "accessible": false
+    },
+    {
+      "id": "S00050",
+      "programme": "IT",
+      "semester": 5,
+      "accessible": false
+    }
+  ],
+  "subjects": [
+    {
+      "id": "DAA",
+      "name": "DAA",
+      "department": "CSE",
+      "minutes": 90,
+      "difficulty": 1,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "OS",
+      "name": "OS",
+      "department": "IT",
+      "minutes": 120,
+      "difficulty": 2,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "CN",
+      "name": "CN",
+      "department": "CSE",
+      "minutes": 90,
+      "difficulty": 3,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "CD",
+      "name": "CD",
+      "department": "IT",
+      "minutes": 120,
+      "difficulty": 4,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "SE",
+      "name": "SE",
+      "department": "CSE",
+      "minutes": 90,
+      "difficulty": 5,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "ECON",
+      "name": "ECON",
+      "department": "IT",
+      "minutes": 120,
+      "difficulty": 1,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "DBMS",
+      "name": "DBMS",
+      "department": "CSE",
+      "minutes": 90,
+      "difficulty": 2,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "JAVA",
+      "name": "JAVA",
+      "department": "IT",
+      "minutes": 120,
+      "difficulty": 3,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "TOC",
+      "name": "TOC",
+      "department": "CSE",
+      "minutes": 90,
+      "difficulty": 4,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    },
+    {
+      "id": "ML",
+      "name": "ML",
+      "department": "IT",
+      "minutes": 120,
+      "difficulty": 5,
+      "allowed": null,
+      "locked": null,
+      "credits": 4
+    }
+  ],
+  "registrations": [
+    {
+      "student": "S00001",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00001",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00001",
+      "subject": "CN",
+      "kind": "backlog"
+    },
+    {
+      "student": "S00002",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00002",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00002",
+      "subject": "ML",
+      "kind": "elective"
+    },
+    {
+      "student": "S00002",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00003",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00003",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00003",
+      "subject": "SE",
+      "kind": "elective"
+    },
+    {
+      "student": "S00004",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00004",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00004",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00004",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00005",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00005",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00005",
+      "subject": "OS",
+      "kind": "elective"
+    },
+    {
+      "student": "S00006",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00006",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00006",
+      "subject": "JAVA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00007",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00007",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00007",
+      "subject": "CD",
+      "kind": "elective"
+    },
+    {
+      "student": "S00007",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00008",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00008",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00008",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00009",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00009",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00009",
+      "subject": "CD",
+      "kind": "elective"
+    },
+    {
+      "student": "S00009",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00010",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00010",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00010",
+      "subject": "DBMS",
+      "kind": "elective"
+    },
+    {
+      "student": "S00010",
+      "subject": "ECON",
+      "kind": "backlog"
+    },
+    {
+      "student": "S00011",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00011",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00011",
+      "subject": "OS",
+      "kind": "elective"
+    },
+    {
+      "student": "S00012",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00012",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00012",
+      "subject": "JAVA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00012",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00013",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00013",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00013",
+      "subject": "DAA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00014",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00014",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00014",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00014",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00015",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00015",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00015",
+      "subject": "CN",
+      "kind": "elective"
+    },
+    {
+      "student": "S00015",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00016",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00016",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00016",
+      "subject": "JAVA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00016",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00017",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00017",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00017",
+      "subject": "DAA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00017",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00018",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00018",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00018",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00019",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00019",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00019",
+      "subject": "DAA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00019",
+      "subject": "SE",
+      "kind": "backlog"
+    },
+    {
+      "student": "S00020",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00020",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00020",
+      "subject": "JAVA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00020",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00021",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00021",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00021",
+      "subject": "SE",
+      "kind": "elective"
+    },
+    {
+      "student": "S00022",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00022",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00022",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00022",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00023",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00023",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00023",
+      "subject": "SE",
+      "kind": "elective"
+    },
+    {
+      "student": "S00023",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00024",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00024",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00024",
+      "subject": "ML",
+      "kind": "elective"
+    },
+    {
+      "student": "S00024",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00025",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00025",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00025",
+      "subject": "CN",
+      "kind": "elective"
+    },
+    {
+      "student": "S00026",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00026",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00026",
+      "subject": "TOC",
+      "kind": "elective"
+    },
+    {
+      "student": "S00027",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00027",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00027",
+      "subject": "CN",
+      "kind": "elective"
+    },
+    {
+      "student": "S00027",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00028",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00028",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00028",
+      "subject": "TOC",
+      "kind": "elective"
+    },
+    {
+      "student": "S00028",
+      "subject": "ML",
+      "kind": "backlog"
+    },
+    {
+      "student": "S00029",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00029",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00029",
+      "subject": "OS",
+      "kind": "elective"
+    },
+    {
+      "student": "S00029",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00030",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00030",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00030",
+      "subject": "JAVA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00031",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00031",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00031",
+      "subject": "OS",
+      "kind": "elective"
+    },
+    {
+      "student": "S00031",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00032",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00032",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00032",
+      "subject": "ML",
+      "kind": "elective"
+    },
+    {
+      "student": "S00032",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00033",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00033",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00033",
+      "subject": "CD",
+      "kind": "elective"
+    },
+    {
+      "student": "S00034",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00034",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00034",
+      "subject": "TOC",
+      "kind": "elective"
+    },
+    {
+      "student": "S00034",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00035",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00035",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00035",
+      "subject": "CN",
+      "kind": "elective"
+    },
+    {
+      "student": "S00035",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00036",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00036",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00036",
+      "subject": "TOC",
+      "kind": "elective"
+    },
+    {
+      "student": "S00037",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00037",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00037",
+      "subject": "SE",
+      "kind": "elective"
+    },
+    {
+      "student": "S00037",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00037",
+      "subject": "CN",
+      "kind": "backlog"
+    },
+    {
+      "student": "S00038",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00038",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00038",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00038",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00039",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00039",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00039",
+      "subject": "SE",
+      "kind": "elective"
+    },
+    {
+      "student": "S00039",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00040",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00040",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00040",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00041",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00041",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00041",
+      "subject": "CD",
+      "kind": "elective"
+    },
+    {
+      "student": "S00042",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00042",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00042",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00042",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00043",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00043",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00043",
+      "subject": "OS",
+      "kind": "elective"
+    },
+    {
+      "student": "S00043",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00044",
+      "subject": "CD",
+      "kind": "regular"
+    },
+    {
+      "student": "S00044",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00044",
+      "subject": "JAVA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00044",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00045",
+      "subject": "SE",
+      "kind": "regular"
+    },
+    {
+      "student": "S00045",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00045",
+      "subject": "DAA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00045",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00046",
+      "subject": "ECON",
+      "kind": "regular"
+    },
+    {
+      "student": "S00046",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00046",
+      "subject": "DBMS",
+      "kind": "backlog"
+    },
+    {
+      "student": "S00047",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00047",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00047",
+      "subject": "DAA",
+      "kind": "elective"
+    },
+    {
+      "student": "S00047",
+      "subject": "CN",
+      "kind": "regular"
+    },
+    {
+      "student": "S00048",
+      "subject": "JAVA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00048",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00048",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00049",
+      "subject": "TOC",
+      "kind": "regular"
+    },
+    {
+      "student": "S00049",
+      "subject": "DAA",
+      "kind": "regular"
+    },
+    {
+      "student": "S00049",
+      "subject": "CN",
+      "kind": "elective"
+    },
+    {
+      "student": "S00049",
+      "subject": "OS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00050",
+      "subject": "ML",
+      "kind": "regular"
+    },
+    {
+      "student": "S00050",
+      "subject": "DBMS",
+      "kind": "regular"
+    },
+    {
+      "student": "S00050",
+      "subject": "ECON",
+      "kind": "elective"
+    },
+    {
+      "student": "S00050",
+      "subject": "TOC",
+      "kind": "regular"
+    }
+  ],
+  "slots": [
+    {
+      "id": "D1-AM",
+      "day": "2026-12-07",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D1-PM",
+      "day": "2026-12-07",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    },
+    {
+      "id": "D2-AM",
+      "day": "2026-12-08",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D2-PM",
+      "day": "2026-12-08",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    },
+    {
+      "id": "D3-AM",
+      "day": "2026-12-09",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D3-PM",
+      "day": "2026-12-09",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    },
+    {
+      "id": "D4-AM",
+      "day": "2026-12-10",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D4-PM",
+      "day": "2026-12-10",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    },
+    {
+      "id": "D5-AM",
+      "day": "2026-12-11",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D5-PM",
+      "day": "2026-12-11",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    },
+    {
+      "id": "D6-AM",
+      "day": "2026-12-12",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D6-PM",
+      "day": "2026-12-12",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    },
+    {
+      "id": "D7-AM",
+      "day": "2026-12-13",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D7-PM",
+      "day": "2026-12-13",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    },
+    {
+      "id": "D8-AM",
+      "day": "2026-12-14",
+      "start": "09:00:00",
+      "end": "12:00:00"
+    },
+    {
+      "id": "D8-PM",
+      "day": "2026-12-14",
+      "start": "13:00:00",
+      "end": "16:00:00"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R001",
+      "building": "North",
+      "rows": 4,
+      "cols": 5,
+      "blocked": [
+        20
+      ],
+      "accessible": [
+        1,
+        2
+      ],
+      "closed": []
+    },
+    {
+      "id": "R002",
+      "building": "South",
+      "rows": 4,
+      "cols": 5,
+      "blocked": [
+        20
+      ],
+      "accessible": [
+        1,
+        2
+      ],
+      "closed": []
+    },
+    {
+      "id": "R003",
+      "building": "North",
+      "rows": 4,
+      "cols": 5,
+      "blocked": [
+        20
+      ],
+      "accessible": [
+        1,
+        2
+      ],
+      "closed": []
+    }
+  ],
+  "faculty": [
+    {
+      "id": "F001",
+      "department": "CSE",
+      "unavailable": [],
+      "daily_limit": 2
+    },
+    {
+      "id": "F002",
+      "department": "IT",
+      "unavailable": [],
+      "daily_limit": 2
+    },
+    {
+      "id": "F003",
+      "department": "CSE",
+      "unavailable": [],
+      "daily_limit": 2
+    },
+    {
+      "id": "F004",
+      "department": "IT",
+      "unavailable": [],
+      "daily_limit": 2
+    },
+    {
+      "id": "F005",
+      "department": "CSE",
+      "unavailable": [],
+      "daily_limit": 2
+    },
+    {
+      "id": "F006",
+      "department": "IT",
+      "unavailable": [],
+      "daily_limit": 2
+    }
+  ],
+  "policy": {
+    "holidays": [],
+    "mixed": true,
+    "staff_per_room": 1,
+    "packing": "best",
+    "weights": {
+      "same_day": 40.0,
+      "consecutive": 12.0,
+      "preparation": 8.0,
+      "period": 8.0,
+      "faculty": 5.0,
+      "space": 5.0,
+      "travel": 2.0,
+      "load": 5.0,
+      "stability": 15.0
+    }
+  }
+}

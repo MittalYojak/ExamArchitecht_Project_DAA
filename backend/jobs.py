@@ -63,7 +63,7 @@ def transition(key,action,who):
         s=Scenario.model_validate_json(row['scenario']);sol=json.loads(row['result'])['solution']
         for f in s.faculty:
             record=d.run('SELECT slots FROM availability WHERE session_id=? AND faculty=?',(row['session_id'],f.id)).fetchone()
-            if record:f.unavailable=sorted(set(f.unavailable)|set(json.loads(record['slots'])))
+            if record:f.unavailable=sorted(set(f.unavailable)|({t.id for t in s.slots}&set(json.loads(record['slots']))))
         errors=audit(s,sol)
         if errors:raise ValueError(errors[0])
         if action=='publish':

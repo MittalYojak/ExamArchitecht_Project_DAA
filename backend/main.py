@@ -16,7 +16,7 @@ from .audit import audit
 
 @asynccontextmanager
 async def lifespan(app):
-    init();yield
+    init(recover=True);yield
 app=FastAPI(title='ExamArchitect',lifespan=lifespan)
 def user(req:Request):
     u=actor(req.cookies.get('exam_session',''))

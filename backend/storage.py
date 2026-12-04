@@ -29,12 +29,12 @@ def db(write=False):
         yield d;d.conn.commit()
     except BaseException:d.conn.rollback();raise
     finally:d.conn.close()
-def init():
+def init(recover=False):
     schema=(ROOT/'backend/schema.sql').read_text()
     with db(True) as d:
         for statement in schema.split(';'):
             if statement.strip():d.run(statement)
-        d.run("UPDATE runs SET stage='Interrupted' WHERE stage IN ('Queued','Running')")
+        if recover:d.run("UPDATE runs SET stage='Interrupted' WHERE stage IN ('Queued','Running')")
 def pwd(password,salt):return hashlib.scrypt(password.encode(),salt=bytes.fromhex(salt),n=2**14,r=8,p=1).hex()
 def create_user(name,role,identity):
     password=secrets.token_urlsafe(15);salt=secrets.token_hex(16)

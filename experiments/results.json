@@ -1,0 +1,443 @@
+[
+  {
+    "size": "micro",
+    "method": "greedy",
+    "students": 50,
+    "exams": 10,
+    "density": 0.8,
+    "status": "COLORED",
+    "slots": 7,
+    "median_ms": 0.052,
+    "range_ms": 0.117,
+    "peak_kib": 8.5,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "micro",
+    "method": "welsh_powell",
+    "students": 50,
+    "exams": 10,
+    "density": 0.8,
+    "status": "COLORED",
+    "slots": 7,
+    "median_ms": 0.047,
+    "range_ms": 0.006,
+    "peak_kib": 1.0,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "micro",
+    "method": "dsatur",
+    "students": 50,
+    "exams": 10,
+    "density": 0.8,
+    "status": "COLORED",
+    "slots": 7,
+    "median_ms": 0.093,
+    "range_ms": 0.064,
+    "peak_kib": 8.7,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "micro",
+    "method": "calendar-greedy",
+    "students": 50,
+    "exams": 10,
+    "density": 0.8,
+    "status": "FEASIBLE",
+    "slots": 7,
+    "median_ms": 20.005,
+    "range_ms": 5.229,
+    "peak_kib": 179.6,
+    "score": 0.20545,
+    "nodes": 11,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "FEASIBLE",
+      "FEASIBLE",
+      "FEASIBLE"
+    ]
+  },
+  {
+    "size": "micro",
+    "method": "calendar-dsatur",
+    "students": 50,
+    "exams": 10,
+    "density": 0.8,
+    "status": "FEASIBLE",
+    "slots": 7,
+    "median_ms": 19.447,
+    "range_ms": 0.445,
+    "peak_kib": 144.0,
+    "score": 0.21617,
+    "nodes": 11,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "FEASIBLE",
+      "FEASIBLE",
+      "FEASIBLE"
+    ]
+  },
+  {
+    "size": "micro",
+    "method": "hybrid",
+    "students": 50,
+    "exams": 10,
+    "density": 0.8,
+    "status": "FEASIBLE",
+    "slots": 10,
+    "median_ms": 1004.323,
+    "range_ms": 5.978,
+    "peak_kib": 777.4,
+    "score": 0.13124,
+    "nodes": 83,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "FEASIBLE",
+      "FEASIBLE",
+      "FEASIBLE"
+    ]
+  },
+  {
+    "size": "small",
+    "method": "greedy",
+    "students": 250,
+    "exams": 25,
+    "density": 0.65333,
+    "status": "COLORED",
+    "slots": 9,
+    "median_ms": 0.177,
+    "range_ms": 0.091,
+    "peak_kib": 21.2,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "small",
+    "method": "welsh_powell",
+    "students": 250,
+    "exams": 25,
+    "density": 0.65333,
+    "status": "COLORED",
+    "slots": 9,
+    "median_ms": 0.125,
+    "range_ms": 0.014,
+    "peak_kib": 1.7,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "small",
+    "method": "dsatur",
+    "students": 250,
+    "exams": 25,
+    "density": 0.65333,
+    "status": "COLORED",
+    "slots": 10,
+    "median_ms": 0.375,
+    "range_ms": 0.057,
+    "peak_kib": 21.2,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "small",
+    "method": "calendar-greedy",
+    "students": 250,
+    "exams": 25,
+    "density": 0.65333,
+    "status": "FEASIBLE",
+    "slots": 12,
+    "median_ms": 107.874,
+    "range_ms": 8.766,
+    "peak_kib": 660.0,
+    "score": 0.20907,
+    "nodes": 26,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "FEASIBLE",
+      "FEASIBLE",
+      "FEASIBLE"
+    ]
+  },
+  {
+    "size": "small",
+    "method": "calendar-dsatur",
+    "students": 250,
+    "exams": 25,
+    "density": 0.65333,
+    "status": "FEASIBLE",
+    "slots": 10,
+    "median_ms": 106.488,
+    "range_ms": 6.367,
+    "peak_kib": 565.8,
+    "score": 0.17788,
+    "nodes": 26,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "FEASIBLE",
+      "FEASIBLE",
+      "FEASIBLE"
+    ]
+  },
+  {
+    "size": "small",
+    "method": "hybrid",
+    "students": 250,
+    "exams": 25,
+    "density": 0.65333,
+    "status": "FEASIBLE",
+    "slots": 13,
+    "median_ms": 1033.293,
+    "range_ms": 9.699,
+    "peak_kib": 1713.5,
+    "score": 0.14444,
+    "nodes": 36,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "FEASIBLE",
+      "FEASIBLE",
+      "FEASIBLE"
+    ]
+  },
+  {
+    "size": "department",
+    "method": "greedy",
+    "students": 1000,
+    "exams": 60,
+    "density": 0.37684,
+    "status": "COLORED",
+    "slots": 13,
+    "median_ms": 0.32,
+    "range_ms": 0.113,
+    "peak_kib": 48.7,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "department",
+    "method": "welsh_powell",
+    "students": 1000,
+    "exams": 60,
+    "density": 0.37684,
+    "status": "COLORED",
+    "slots": 12,
+    "median_ms": 0.354,
+    "range_ms": 0.051,
+    "peak_kib": 3.0,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "department",
+    "method": "dsatur",
+    "students": 1000,
+    "exams": 60,
+    "density": 0.37684,
+    "status": "COLORED",
+    "slots": 11,
+    "median_ms": 1.475,
+    "range_ms": 0.105,
+    "peak_kib": 48.7,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "college",
+    "method": "greedy",
+    "students": 5000,
+    "exams": 200,
+    "density": 0.16362,
+    "status": "COLORED",
+    "slots": 18,
+    "median_ms": 1.497,
+    "range_ms": 0.188,
+    "peak_kib": 168.0,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "college",
+    "method": "welsh_powell",
+    "students": 5000,
+    "exams": 200,
+    "density": 0.16362,
+    "status": "COLORED",
+    "slots": 14,
+    "median_ms": 1.571,
+    "range_ms": 0.086,
+    "peak_kib": 11.4,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "college",
+    "method": "dsatur",
+    "students": 5000,
+    "exams": 200,
+    "density": 0.16362,
+    "status": "COLORED",
+    "slots": 14,
+    "median_ms": 14.779,
+    "range_ms": 1.307,
+    "peak_kib": 168.0,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "university",
+    "method": "greedy",
+    "students": 20000,
+    "exams": 600,
+    "density": 0.06931,
+    "status": "COLORED",
+    "slots": 22,
+    "median_ms": 5.674,
+    "range_ms": 1.511,
+    "peak_kib": 651.6,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "university",
+    "method": "welsh_powell",
+    "students": 20000,
+    "exams": 600,
+    "density": 0.06931,
+    "status": "COLORED",
+    "slots": 17,
+    "median_ms": 5.69,
+    "range_ms": 0.139,
+    "peak_kib": 33.0,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  },
+  {
+    "size": "university",
+    "method": "dsatur",
+    "students": 20000,
+    "exams": 600,
+    "density": 0.06931,
+    "status": "COLORED",
+    "slots": 15,
+    "median_ms": 127.603,
+    "range_ms": 6.418,
+    "peak_kib": 490.8,
+    "score": null,
+    "nodes": null,
+    "violations": 0,
+    "repeats": 3,
+    "outcomes": [
+      "COLORED",
+      "COLORED",
+      "COLORED"
+    ]
+  }
+]
